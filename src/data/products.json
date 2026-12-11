@@ -1,0 +1,953 @@
+[
+ {
+  "id": "visiting-cards",
+  "category": "Business stationery",
+  "title": "Visiting Cards",
+  "description": "Visiting Cards for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "Standard"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "100",
+     "170",
+     "300"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "None",
+     "Matte lamination",
+     "Gloss lamination"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-visiting-cards.jpg"
+ },
+ {
+  "id": "letterheads",
+  "category": "Business stationery",
+  "title": "Letterheads",
+  "description": "Letterheads for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "Standard"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "100",
+     "170",
+     "300"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "None",
+     "Matte lamination",
+     "Gloss lamination"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-letterheads.svg"
+ },
+ {
+  "id": "bill-books",
+  "category": "Business stationery",
+  "title": "Bill Books",
+  "description": "Bill Books for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "Standard"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "100",
+     "170",
+     "300"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "None",
+     "Matte lamination",
+     "Gloss lamination"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-bill-books.svg"
+ },
+ {
+  "id": "id-cards",
+  "category": "Business stationery",
+  "title": "ID Cards",
+  "description": "ID Cards for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "Standard"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "100",
+     "170",
+     "300"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "None",
+     "Matte lamination",
+     "Gloss lamination"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-id-cards.svg"
+ },
+ {
+  "id": "certificates",
+  "category": "Business stationery",
+  "title": "Certificates",
+  "description": "Certificates for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "Standard"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "100",
+     "170",
+     "300"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "None",
+     "Matte lamination",
+     "Gloss lamination"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-certificates.svg"
+ },
+ {
+  "id": "diaries",
+  "category": "Business stationery",
+  "title": "Diaries",
+  "description": "Diaries for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "Standard"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "100",
+     "170",
+     "300"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "None",
+     "Matte lamination",
+     "Gloss lamination"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-diaries.svg"
+ },
+ {
+  "id": "flyers",
+  "category": "Marketing & promotional print",
+  "title": "Flyers",
+  "description": "Flyers for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "A3"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "130",
+     "170",
+     "250"
+    ]
+   },
+   {
+    "key": "Sides",
+    "choices": [
+     "Single side",
+     "Both sides"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-flyers.jpg"
+ },
+ {
+  "id": "pamphlets",
+  "category": "Marketing & promotional print",
+  "title": "Pamphlets",
+  "description": "Pamphlets for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "A3"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "130",
+     "170",
+     "250"
+    ]
+   },
+   {
+    "key": "Sides",
+    "choices": [
+     "Single side",
+     "Both sides"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-pamphlets.svg"
+ },
+ {
+  "id": "brochures",
+  "category": "Marketing & promotional print",
+  "title": "Brochures",
+  "description": "Brochures for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "A3"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "130",
+     "170",
+     "250"
+    ]
+   },
+   {
+    "key": "Sides",
+    "choices": [
+     "Single side",
+     "Both sides"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-brochures.jpg"
+ },
+ {
+  "id": "posters",
+  "category": "Marketing & promotional print",
+  "title": "Posters",
+  "description": "Posters for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "A3"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "130",
+     "170",
+     "250"
+    ]
+   },
+   {
+    "key": "Sides",
+    "choices": [
+     "Single side",
+     "Both sides"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-posters.svg"
+ },
+ {
+  "id": "calendars",
+  "category": "Marketing & promotional print",
+  "title": "Calendars",
+  "description": "Calendars for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "A3"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "130",
+     "170",
+     "250"
+    ]
+   },
+   {
+    "key": "Sides",
+    "choices": [
+     "Single side",
+     "Both sides"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-calendars.svg"
+ },
+ {
+  "id": "menu-cards",
+  "category": "Marketing & promotional print",
+  "title": "Menu Cards",
+  "description": "Menu Cards for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "A3"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "130",
+     "170",
+     "250"
+    ]
+   },
+   {
+    "key": "Sides",
+    "choices": [
+     "Single side",
+     "Both sides"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-menu-cards.svg"
+ },
+ {
+  "id": "promotional-materials",
+  "category": "Marketing & promotional print",
+  "title": "Promotional Materials",
+  "description": "Promotional Materials for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Size",
+    "choices": [
+     "A4",
+     "A5",
+     "A3"
+    ]
+   },
+   {
+    "key": "Paper GSM",
+    "choices": [
+     "130",
+     "170",
+     "250"
+    ]
+   },
+   {
+    "key": "Sides",
+    "choices": [
+     "Single side",
+     "Both sides"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-promotional-materials.svg"
+ },
+ {
+  "id": "flex-printing",
+  "category": "Large-format & signage",
+  "title": "Flex Printing",
+  "description": "Flex Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-flex-printing.jpg"
+ },
+ {
+  "id": "banners",
+  "category": "Large-format & signage",
+  "title": "Banners",
+  "description": "Banners for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-banners.jpg"
+ },
+ {
+  "id": "vinyl-printing",
+  "category": "Large-format & signage",
+  "title": "Vinyl Printing",
+  "description": "Vinyl Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-vinyl-printing.svg"
+ },
+ {
+  "id": "sunboard-printing",
+  "category": "Large-format & signage",
+  "title": "Sunboard Printing",
+  "description": "Sunboard Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-sunboard-printing.svg"
+ },
+ {
+  "id": "sunpack-printing",
+  "category": "Large-format & signage",
+  "title": "Sunpack Printing",
+  "description": "Sunpack Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-sunpack-printing.svg"
+ },
+ {
+  "id": "signboards",
+  "category": "Large-format & signage",
+  "title": "Signboards",
+  "description": "Signboards for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-signboards.svg"
+ },
+ {
+  "id": "no-parking-boards",
+  "category": "Large-format & signage",
+  "title": "No-Parking Boards",
+  "description": "No-Parking Boards for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "project-3.jpg"
+ },
+ {
+  "id": "digital-flex",
+  "category": "Large-format & signage",
+  "title": "Digital Flex",
+  "description": "Digital Flex for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "project-1.jpg"
+ },
+ {
+  "id": "event-signage",
+  "category": "Large-format & signage",
+  "title": "Event Signage",
+  "description": "Event Signage for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Flex",
+     "Vinyl",
+     "Sunboard",
+     "Sunpack"
+    ]
+   },
+   {
+    "key": "Size",
+    "choices": [
+     "As per requirement"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-event-signage.svg"
+ },
+ {
+  "id": "product-labels",
+  "category": "Labels & stickers",
+  "title": "Product Labels",
+  "description": "Product Labels for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Paper",
+     "Vinyl"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "Matte",
+     "Gloss"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-product-labels.svg"
+ },
+ {
+  "id": "bottle-labels",
+  "category": "Labels & stickers",
+  "title": "Bottle Labels",
+  "description": "Bottle Labels for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Paper",
+     "Vinyl"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "Matte",
+     "Gloss"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-bottle-labels.svg"
+ },
+ {
+  "id": "vinyl-stickers",
+  "category": "Labels & stickers",
+  "title": "Vinyl Stickers",
+  "description": "Vinyl Stickers for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Paper",
+     "Vinyl"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "Matte",
+     "Gloss"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-vinyl-stickers.jpg"
+ },
+ {
+  "id": "logo-stickers",
+  "category": "Labels & stickers",
+  "title": "Logo Stickers",
+  "description": "Logo Stickers for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Paper",
+     "Vinyl"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "Matte",
+     "Gloss"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-logo-stickers.svg"
+ },
+ {
+  "id": "multicolour-stickers",
+  "category": "Labels & stickers",
+  "title": "Multicolour Stickers",
+  "description": "Multicolour Stickers for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [
+   {
+    "key": "Material",
+    "choices": [
+     "Paper",
+     "Vinyl"
+    ]
+   },
+   {
+    "key": "Finish",
+    "choices": [
+     "Matte",
+     "Gloss"
+    ]
+   }
+  ],
+  "visible": true,
+  "image": "svc-multicolour-stickers.svg"
+ },
+ {
+  "id": "screen-printing",
+  "category": "Specialty printing",
+  "title": "Screen Printing",
+  "description": "Screen Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-screen-printing.svg"
+ },
+ {
+  "id": "uv-printing",
+  "category": "Specialty printing",
+  "title": "UV Printing",
+  "description": "UV Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-uv-printing.svg"
+ },
+ {
+  "id": "laser-printing",
+  "category": "Specialty printing",
+  "title": "Laser Printing",
+  "description": "Laser Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-laser-printing.svg"
+ },
+ {
+  "id": "dtf-printing",
+  "category": "Specialty printing",
+  "title": "DTF Printing",
+  "description": "DTF Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-dtf-printing.svg"
+ },
+ {
+  "id": "t-shirt-printing",
+  "category": "Specialty printing",
+  "title": "T-Shirt Printing",
+  "description": "T-Shirt Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-t-shirt-printing.jpg"
+ },
+ {
+  "id": "bag-printing",
+  "category": "Specialty printing",
+  "title": "Bag Printing",
+  "description": "Bag Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-bag-printing.svg"
+ },
+ {
+  "id": "saree-printing",
+  "category": "Specialty printing",
+  "title": "Saree Printing",
+  "description": "Saree Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-saree-printing.svg"
+ },
+ {
+  "id": "flags",
+  "category": "Specialty printing",
+  "title": "Flags",
+  "description": "Flags for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-flags.svg"
+ },
+ {
+  "id": "badges",
+  "category": "Specialty printing",
+  "title": "Badges",
+  "description": "Badges for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-badges.svg"
+ },
+ {
+  "id": "plastic-cards",
+  "category": "Specialty printing",
+  "title": "Plastic Cards",
+  "description": "Plastic Cards for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-plastic-cards.svg"
+ },
+ {
+  "id": "photography",
+  "category": "Photo & document",
+  "title": "Photography",
+  "description": "Photography for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-photography.svg"
+ },
+ {
+  "id": "photo-printing",
+  "category": "Photo & document",
+  "title": "Photo Printing",
+  "description": "Photo Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-photo-printing.svg"
+ },
+ {
+  "id": "book-printing",
+  "category": "Photo & document",
+  "title": "Book Printing",
+  "description": "Book Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-book-printing.svg"
+ },
+ {
+  "id": "document-printing",
+  "category": "Photo & document",
+  "title": "Document Printing",
+  "description": "Document Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-document-printing.svg"
+ },
+ {
+  "id": "google-ads-management",
+  "category": "Advertising & press",
+  "title": "Google Ads Management",
+  "description": "Google Ads Management for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-google-ads-management.svg"
+ },
+ {
+  "id": "event-organising",
+  "category": "Advertising & press",
+  "title": "Event Organising",
+  "description": "Event Organising for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-event-organising.svg"
+ },
+ {
+  "id": "offset-printing",
+  "category": "Advertising & press",
+  "title": "Offset Printing",
+  "description": "Offset Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-offset-printing.svg"
+ },
+ {
+  "id": "digital-printing",
+  "category": "Advertising & press",
+  "title": "Digital Printing",
+  "description": "Digital Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-digital-printing.jpg"
+ },
+ {
+  "id": "general-press-services",
+  "category": "Advertising & press",
+  "title": "General Press Services",
+  "description": "General Press Services for businesses, institutions and events. Share your requirement for specifications and a quotation.",
+  "options": [],
+  "visible": true,
+  "image": "svc-general-press-services.svg"
+ }
+]

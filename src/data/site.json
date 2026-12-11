@@ -1,0 +1,77 @@
+{
+ "name": "GAJANANA",
+ "tagline": "PRINTING & PROMOTIONS",
+ "whatsapp": "917483444705",
+ "phoneDisplay": "+91 74834 44705",
+ "hero": {
+  "eyebrow": "PRINT • PROMOTE • GROW",
+  "title": "Ideas that deserve to be seen.",
+  "text": "Printing, signage and promotional solutions for businesses, institutions and events across Karnataka."
+ },
+ "email": "Gajananaprintz@gmail.com",
+ "address": "",
+ "hours": "",
+ "serviceArea": "Karnataka, India (priority: Bengaluru)",
+ "industries": [
+  "Schools",
+  "Hospitals",
+  "Salons",
+  "Retail",
+  "Corporate"
+ ],
+ "synonyms": {
+  "business card": "visiting cards",
+  "visiting card": "visiting cards",
+  "hoarding": "flex printing",
+  "tshirt": "t-shirt printing",
+  "sticker": "vinyl stickers",
+  "pamphlet": "flyers"
+ },
+ "popular": [
+  "visiting-cards",
+  "flyers",
+  "brochures"
+ ],
+ "featured": [
+  "flyers",
+  "visiting-cards",
+  "banners",
+  "brochures",
+  "flex-printing",
+  "vinyl-stickers",
+  "digital-printing",
+  "t-shirt-printing"
+ ],
+ "mapUrl": "",
+ "social": {
+  "facebook": "",
+  "instagram": "https://www.instagram.com/gajananaprintingpromotions?fqnt=MWo2bHdkc2VydWpyeg==",
+  "youtube": "",
+  "linkedin": "",
+  "justdial": "https://jsdl.in/RSL-TUG1796894495"
+ },
+ "waGreeting": "Welcome to Gajanana Printing & Promotions! How can we help you?",
+ "waOptions": [
+  {
+   "label": "Get a quotation",
+   "msg": "Hello Gajanana Printing & Promotions, I would like a quotation."
+  },
+  {
+   "label": "Visiting cards, flyers, brochures",
+   "msg": "Hello, I need printing for visiting cards / flyers / brochures. Please share details."
+  },
+  {
+   "label": "Flex, banners & signage",
+   "msg": "Hello, I need flex / banner / signage printing. Please share details."
+  },
+  {
+   "label": "Stickers, labels & T-shirts",
+   "msg": "Hello, I need stickers / labels / T-shirt printing. Please share details."
+  },
+  {
+   "label": "Something else",
+   "msg": "Hello, I need a service that is not listed on your website."
+  }
+ ],
+ "justdialMessage": "This is Gajanana Printing And Promotions. I noticed you were looking for Printing Press in our area, we would love to offer you a competitive quote! Check out our business profile here: https://jsdl.in/RSL-TUG1796894495"
+}
