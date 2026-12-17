@@ -65,7 +65,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-letterheads.svg"
+  "image": "svc-letterheads.jpg"
  },
  {
   "id": "bill-books",
@@ -133,7 +133,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-id-cards.svg"
+  "image": "svc-id-cards.jpg"
  },
  {
   "id": "certificates",
@@ -167,7 +167,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-certificates.svg"
+  "image": "svc-certificates.jpg"
  },
  {
   "id": "diaries",
@@ -201,7 +201,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-diaries.svg"
+  "image": "svc-diaries.jpg"
  },
  {
   "id": "flyers",
@@ -267,7 +267,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-pamphlets.svg"
+  "image": "svc-pamphlets.jpg"
  },
  {
   "id": "brochures",
@@ -366,7 +366,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-calendars.svg"
+  "image": "svc-calendars.jpg"
  },
  {
   "id": "menu-cards",
@@ -399,7 +399,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-menu-cards.svg"
+  "image": "svc-menu-cards.jpg"
  },
  {
   "id": "promotional-materials",
@@ -432,7 +432,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-promotional-materials.svg"
+  "image": "svc-promotional-materials.jpg"
  },
  {
   "id": "flex-printing",
@@ -507,7 +507,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-vinyl-printing.svg"
+  "image": "svc-vinyl-printing.jpg"
  },
  {
   "id": "sunboard-printing",
@@ -532,7 +532,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-sunboard-printing.svg"
+  "image": "svc-sunboard-printing.jpg"
  },
  {
   "id": "sunpack-printing",
@@ -557,7 +557,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-sunpack-printing.svg"
+  "image": "svc-sunpack-printing.jpg"
  },
  {
   "id": "signboards",
@@ -582,7 +582,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-signboards.svg"
+  "image": "svc-signboards.jpg"
  },
  {
   "id": "no-parking-boards",
@@ -657,7 +657,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-event-signage.svg"
+  "image": "svc-event-signage.jpg"
  },
  {
   "id": "product-labels",
@@ -681,7 +681,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-product-labels.svg"
+  "image": "svc-product-labels.jpg"
  },
  {
   "id": "bottle-labels",
@@ -705,7 +705,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-bottle-labels.svg"
+  "image": "svc-bottle-labels.jpg"
  },
  {
   "id": "vinyl-stickers",
@@ -777,7 +777,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-multicolour-stickers.svg"
+  "image": "svc-multicolour-stickers.jpg"
  },
  {
   "id": "screen-printing",
@@ -786,7 +786,7 @@
   "description": "Screen Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-screen-printing.svg"
+  "image": "svc-screen-printing.jpg"
  },
  {
   "id": "uv-printing",
@@ -795,7 +795,7 @@
   "description": "UV Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-uv-printing.svg"
+  "image": "svc-uv-printing.jpg"
  },
  {
   "id": "laser-printing",
@@ -804,7 +804,7 @@
   "description": "Laser Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-laser-printing.svg"
+  "image": "svc-laser-printing.jpg"
  },
  {
   "id": "dtf-printing",
@@ -813,7 +813,7 @@
   "description": "DTF Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-dtf-printing.svg"
+  "image": "svc-dtf-printing.jpg"
  },
  {
   "id": "t-shirt-printing",
@@ -831,7 +831,7 @@
   "description": "Bag Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-bag-printing.svg"
+  "image": "svc-bag-printing.jpg"
  },
  {
   "id": "saree-printing",
@@ -840,7 +840,7 @@
   "description": "Saree Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-saree-printing.svg"
+  "image": "svc-saree-printing.jpg"
  },
  {
   "id": "flags",
@@ -849,7 +849,7 @@
   "description": "Flags for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-flags.svg"
+  "image": "svc-flags.jpg"
  },
  {
   "id": "badges",
@@ -858,7 +858,7 @@
   "description": "Badges for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-badges.svg"
+  "image": "svc-badges.jpg"
  },
  {
   "id": "plastic-cards",
@@ -867,7 +867,7 @@
   "description": "Plastic Cards for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-plastic-cards.svg"
+  "image": "svc-plastic-cards.jpg"
  },
  {
   "id": "photography",
@@ -876,7 +876,7 @@
   "description": "Photography for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-photography.svg"
+  "image": "svc-photography.jpg"
  },
  {
   "id": "photo-printing",
@@ -885,7 +885,7 @@
   "description": "Photo Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-photo-printing.svg"
+  "image": "svc-photo-printing.jpg"
  },
  {
   "id": "book-printing",
@@ -894,7 +894,7 @@
   "description": "Book Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-book-printing.svg"
+  "image": "svc-book-printing.jpg"
  },
  {
   "id": "document-printing",
@@ -903,7 +903,7 @@
   "description": "Document Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-document-printing.svg"
+  "image": "svc-document-printing.jpg"
  },
  {
   "id": "google-ads-management",
@@ -912,7 +912,7 @@
   "description": "Google Ads Management for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-google-ads-management.svg"
+  "image": "svc-google-ads-management.jpg"
  },
  {
   "id": "event-organising",
@@ -921,7 +921,7 @@
   "description": "Event Organising for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-event-organising.svg"
+  "image": "svc-event-organising.jpg"
  },
  {
   "id": "offset-printing",
@@ -930,7 +930,7 @@
   "description": "Offset Printing for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-offset-printing.svg"
+  "image": "svc-offset-printing.jpg"
  },
  {
   "id": "digital-printing",
@@ -948,7 +948,7 @@
   "description": "General Press Services for businesses, institutions and events. Share your requirement for specifications and a quotation.",
   "options": [],
   "visible": true,
-  "image": "svc-general-press-services.svg"
+  "image": "svc-general-press-services.jpg"
  },
 {"id":"bicycle-advertising","category":"Outdoor & local marketing","title":"Bicycle Advertising","description":"Branded bicycle advertising that takes your message through your target neighbourhoods. Share your area and duration for a quotation.","image":"svc-bicycle-advertising.jpg","options":[],"visible":true},
 {"id":"pole-board-advertising","category":"Outdoor & local marketing","title":"Pole Board Advertising","description":"Advertising boards on poles along roads and neighbourhoods. Tell us the locations you want to cover.","image":"svc-pole-board-advertising.jpg","options":[],"visible":true},
