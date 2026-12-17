@@ -949,7 +949,7 @@
   "options": [],
   "visible": true,
   "image": "svc-general-press-services.svg"
- }
+ },
  {"id":"bicycle-marketing","category":"Outdoor & local marketing","title":"Bicycle Marketing","description":"Branded bicycle advertising to take your message around your target area. Request a quote for your route and duration.","image":"svc-bicycle-marketing.jpg","options":[],"visible":true},
 {"id":"pole-board-marketing","category":"Outdoor & local marketing","title":"Pole Board Marketing","description":"Advertising boards on poles along roads and neighbourhoods. Tell us the locations you want to cover.","image":"svc-pole-board-marketing.jpg","options":[],"visible":true},
 {"id":"metro-station-marketing","category":"Outdoor & local marketing","title":"Metro Station Marketing","description":"Brand promotion at metro stations. Share your campaign details and we will send a quotation.","image":"svc-metro-station-marketing.jpg","options":[],"visible":true},
