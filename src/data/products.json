@@ -99,7 +99,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-bill-books.svg"
+  "image": "svc-bill-books.jpg"
  },
  {
   "id": "id-cards",
@@ -333,7 +333,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-posters.svg"
+  "image": "svc-posters.jpg"
  },
  {
   "id": "calendars",
@@ -753,7 +753,7 @@
    }
   ],
   "visible": true,
-  "image": "svc-logo-stickers.svg"
+  "image": "svc-logo-stickers.jpg"
  },
  {
   "id": "multicolour-stickers",
