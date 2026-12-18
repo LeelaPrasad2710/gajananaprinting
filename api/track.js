@@ -4,7 +4,7 @@ const TYPES=new Set(['view','visit','whatsapp','call','email','instagram','justd
 export default async function handler(req,res){
   if(req.method!=='POST')return res.status(405).end()
   if(/bot|crawl|spider|preview|headless|lighthouse/i.test(req.headers['user-agent']||''))return res.status(204).end()
-  if(!configured)return res.status(204).end()
+  if(process.env.ENABLE_LEGACY_ANALYTICS!=='true'||!configured)return res.status(204).end()
   let b=req.body;if(typeof b==='string'){try{b=JSON.parse(b)}catch{return res.status(400).end()}}
   const t=b&&b.type;if(!TYPES.has(t))return res.status(400).end()
   const {date,hour}=ist(),key='d:'+date,cmds=[]

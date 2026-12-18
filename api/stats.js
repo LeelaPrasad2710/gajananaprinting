@@ -6,7 +6,7 @@ export default async function handler(req,res){
   const key=process.env.DASHBOARD_KEY
   if(!key)return res.status(503).json({error:'no_key',message:'DASHBOARD_KEY is not set in Vercel.'})
   if(!same(req.headers['x-dashboard-key']||'',key))return res.status(401).json({error:'unauthorized',message:'Wrong dashboard key.'})
-  if(!configured)return res.status(503).json({error:'no_store',message:'Counter storage (Upstash Redis) is not connected yet.'})
+  if(process.env.ENABLE_LEGACY_ANALYTICS!=='true'||!configured)return res.status(503).json({error:'no_store',message:'Counter storage (Upstash Redis) is not connected yet.'})
   const n=Math.min(90,Math.max(1,parseInt(req.query.days)||30)),dates=[]
   for(let i=n-1;i>=0;i--)dates.push(ist(new Date(Date.now()-i*864e5)).date)
   try{const r=await pipeline(dates.map(d=>['HGETALL','d:'+d]))

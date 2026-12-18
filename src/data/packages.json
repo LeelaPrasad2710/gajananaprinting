@@ -1,0 +1,6 @@
+[
+ {"id":"new-business","title":"New business starter","description":"Launch your brand with the print essentials.","image":"svc-visiting-cards.jpg","services":["visiting-cards","letterheads","signboards","flyers"]},
+ {"id":"restaurant","title":"Restaurant & café","description":"Build a recognisable look from menus to promotions.","image":"svc-menu-cards.jpg","services":["menu-cards","product-labels","posters","social-media-marketing"]},
+ {"id":"corporate","title":"Corporate essentials","description":"Consistent stationery and materials for your team.","image":"svc-id-cards.jpg","services":["id-cards","diaries","letterheads","promotional-materials"]},
+ {"id":"local-campaign","title":"Local advertising","description":"Reach customers across neighbourhoods and high-traffic locations.","image":"svc-bicycle-advertising.jpg","services":["pole-board-advertising","bicycle-advertising","pamphlet-flyer-distribution","banners"]}
+]

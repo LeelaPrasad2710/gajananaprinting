@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /dashboard
 Disallow: /api/
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Disallow: /dashboard
+Disallow: /quote
+Sitemap: https://gajanana-printing-promotions.vercel.app/sitemap.xml
