@@ -86,7 +86,15 @@ function Home(){
     <div className="row" ref={rowRef} tabIndex={0} aria-label="Services, scrollable">{feat.map(p=><Link key={p.id} to={`/services/${p.id}`} className="svc-c"><Tile p={p}/><b>{p.title}</b></Link>)}</div></div></section>
   <section className="three wrap">
     <div><div className="h-row"><h2>Popular Products</h2><Link to="/services">View All Services →</Link></div>
-      <div className="pop">{pop.map(p=><Link key={p.id} to={`/services/${p.id}`} className="pc"><Tile p={p} src={img(p.image)}}/><b>{p.title}</b><span className="red">Request a Quote</span></Link>)}</div></div>
+      <div className="pop">
+  {pop.map(p => (
+    <Link key={p.id} to={`/services/${p.id}`} className="pc">
+      <Tile p={p} src={img(p.image)}/>
+      <b>{p.title}</b>
+      <span className="red">Request a Quote</span>
+    </Link>
+  ))}
+</div></div>
     <div><h2>Our Clients</h2><p className="muted">Industries we serve</p><div className="inds">{site.industries.map(i=><span key={i} className="ind">{i}</span>)}</div></div>
     <div><div className="h-row"><h2>Our Projects</h2><Link to="/work">Explore our work →</Link></div>
       <div className="proj">{projects.slice(0,3).map(p=><Tile key={p.title} p={p} cls="sq"/>)}</div></div>
